@@ -332,12 +332,33 @@ footer.site {
   box-shadow: var(--shadow);
 }
 
+.crumbs {
+  font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  margin: 0 0 0.6rem;
+}
+.guides {
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem 1.2rem;
+  margin: 1.4rem 0 1.4rem;
+  box-shadow: var(--shadow);
+  font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+.guides h2 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+.guides ul { margin: 0; padding-left: 1.2rem; }
+.guides li { margin: 0.35rem 0; }
+table.compact { min-width: 0; }
+table.compact tbody th { width: 9rem; max-width: 9rem; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
 
 @media print {
-  header.site, .toc, .skip { display: none; }
+  header.site, .toc, .skip, .guides { display: none; }
   body { background: #fff; color: #000; font-size: 11pt; }
   a { color: inherit; }
   .table-scroll, .card, .disclaimer { box-shadow: none; }
